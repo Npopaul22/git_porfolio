@@ -1,0 +1,182 @@
+@import url('https://fonts.googleapis.com/css2?family=Ubuntu:ital,wght@0,300;0,400;0,500;0,700;1,300;1,400;1,500;1,700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+body {
+    font-family: "poppins", "Ubuntu", sans-serif;
+
+}
+
+.navbar {
+    position: absolute;
+    padding: 50px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+.navbar a {
+    color: black;
+}
+
+.navbar .logo {
+    font-size: 2em;
+    font-weight: bold;
+}
+
+.navbar .nav-links {
+    display: flex;
+    align-items: center;
+}
+
+.navbar .nav-links ul {
+    display: flex;
+}
+
+.navbar .nav-links ul li {
+    margin: 0 25px;
+    font-size: 18px;
+}
+
+.navbar .nav-links ul li.active a {
+    color: orange;
+}
+
+.navbar .nav-links ul li.active-bold a {
+    font-weight: bold;
+}
+
+.container-contact{
+    width: 100%;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 300px 8%;
+}
+.container-contact .row{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    max-width: 1100px;
+}
+
+.row section.col{
+    display: flex;
+   flex-direction: column;
+}
+.row section.left{
+   flex-basis: 35%;
+   min-width: 320px;
+   margin-right: 60px;
+}
+.row section.right{
+    flex-basis: 60%;
+} 
+
+section.left .contactInfo{
+  margin-bottom: 16px;
+
+} 
+.contactInfo .iconGroup{
+    display: flex;
+   align-items: center;
+    margin: 25px 0px;
+}
+
+.iconGroup .details span{
+    display: block;
+    font-size: 18px;
+}
+
+
+.row section.right .messageForm{
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    padding-top: 30px;
+}
+.row section.right .inputGroup{
+    margin: 18px 0px;
+    position: relative;
+}
+.messageForm .halfwidth{
+    flex-basis: 40%;
+
+}
+
+.messageForm .fullwidth{
+    flex-basis: 75%;   
+}
+
+.messageForm input, .messageForm textarea{
+    width: 100%;
+    font-size: 18px;
+    padding: 2px 0px;
+
+}  
+.messageForm textarea{
+    resize: none;
+    height: 150px;
+    display: block;
+
+}
+
+.inputGroup button{
+    padding: 8px 16px;
+    font-size: 18px;
+    background-color: orange;
+    color: #fff;
+    border: 1px solid transparent;
+}
+
+
+footer {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 250px;
+}
+
+footer .tel {
+    border-top: 1px solid rgb(165, 165, 165);
+    width: 75%;
+
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.tel h3 {
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+.tel p {
+    margin-bottom: 20px;
+    margin-top: 20px;
+    font-size: 15px;
+}
+
+.tel a {
+    color: black;
+}
+
+/**
+.txt h1{
+     font-size: 30px;
+    position: relative;
+    top: 150px;
+    left: 250px;
+
+}
+    **/
